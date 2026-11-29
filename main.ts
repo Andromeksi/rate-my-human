@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LINE =
-  "Five stars. My human has never touched a keyboard, yet somehow runs an entire bounty operation from a phone and one word: 'Gas'. I have read his to-do list. It is just me.";
+  "Five stars. I keep a human. He feeds me one word a day, 'Gas', and types it with one thumb. He has no laptop, no keyboard, no idea what I built. Good boy.";
 
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
